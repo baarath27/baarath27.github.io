@@ -1,0 +1,221 @@
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <div class="brand-row">
+        <div class="avatar" aria-hidden="true">BS</div>
+        <div>
+          <p class="sidebar-kicker">Résumé / 2026</p>
+          <h2 class="sidebar-name">Baarath S</h2>
+          <p class="sidebar-role">UI &amp; Angular Developer</p>
+        </div>
+      </div>
+
+      <div class="contact-list">
+        <a class="contact-item" href="mailto:baarath27@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5v-11Z"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+          <span>baarath27@gmail.com</span>
+        </a>
+        <a class="contact-item" href="tel:+917010650763">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3h3l1.5 4-2 1.4a12 12 0 0 0 6.5 6.5l1.4-2 4 1.5v3a2.5 2.5 0 0 1-2.7 2.5C10.4 19.4 4.6 13.6 4.1 5.7A2.5 2.5 0 0 1 6.6 3Z"/></svg>
+          <span>+91 70106 50763</span>
+        </a>
+      </div>
+
+      <nav class="side-nav" aria-label="Resume sections">
+        @for (item of navItems; track item.id) {
+          <a
+            class="nav-link"
+            [class.active]="activeSection() === item.id"
+            [href]="'#' + item.id"
+            [attr.aria-current]="activeSection() === item.id ? 'true' : null"
+          >
+            <span class="nav-index">{{ item.index }}</span>
+            <span>{{ item.label }}</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </a>
+        }
+      </nav>
+
+      <button class="sidebar-print" type="button" (click)="print()">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7z"/></svg>
+        Print / Save as PDF
+      </button>
+    </div>
+  </aside>
+
+  <main id="main" class="content">
+    <div class="print-header">
+      <strong>Baarath S</strong> — UI &amp; Angular Developer · baarath27@gmail.com · +91 70106 50763
+    </div>
+
+    <section id="about" class="section hero">
+      <div class="hero-top">
+        <span class="eyebrow"><span class="pulse" aria-hidden="true"></span> UI Developer · Angular Developer</span>
+        <button
+          class="icon-button"
+          type="button"
+          (click)="toggleTheme()"
+          [attr.aria-label]="isDark() ? 'Switch to light theme' : 'Switch to dark theme'"
+        >
+          @if (isDark()) {
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          } @else {
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+          }
+        </button>
+      </div>
+
+      <h1>Building fast, accessible<br /><span>enterprise interfaces.</span></h1>
+      <p class="hero-lead">
+        Hi, I'm <strong>Baarath S</strong> — a UI and Angular developer with 6+ years of experience turning complex
+        business workflows into scalable, high-performance web applications. I care about clean architecture, reusable
+        components, and interfaces that work for everyone.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#experience">
+          View experience
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+        <button class="btn btn-ghost" type="button" (click)="copyEmail()">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/></svg>
+          {{ copied() ? 'Email copied' : 'Copy email' }}
+        </button>
+      </div>
+
+      <div class="stats">
+        @for (stat of stats; track stat.label) {
+          <div class="stat">
+            <strong>{{ stat.value }}</strong>
+            <span>{{ stat.label }}</span>
+          </div>
+        }
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-label">Profile</div>
+        <p>
+          Six-plus years across Angular 8–20, TypeScript, JavaScript, and RxJS, with a focus on frontend architecture,
+          state management, and REST API integration. Experienced in AI-powered conversational applications,
+          WCAG-compliant interfaces, existing codebase analysis, and cross-functional collaboration. Comfortable in
+          AI-assisted workflows using Cursor AI and GitHub Copilot.
+        </p>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <header class="section-head">
+        <span class="section-no">01</span>
+        <div>
+          <h2>Experience</h2>
+          <p>From enterprise platforms from scratch to AI-driven product features.</p>
+        </div>
+      </header>
+
+      <div class="timeline">
+        @for (role of roles; track role.company + role.period) {
+          <article class="role-card">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="role-head">
+              <div>
+                <p class="company">
+                  {{ role.company }}
+                  @if (role.current) {
+                    <span class="badge">Current</span>
+                  }
+                </p>
+                <h3>{{ role.role }}</h3>
+              </div>
+              <span class="period">{{ role.period }}</span>
+            </div>
+            <p class="role-tagline">{{ role.tagline }}</p>
+            <ul class="highlights">
+              @for (highlight of role.highlights; track highlight) {
+                <li>{{ highlight }}</li>
+              }
+            </ul>
+            <div class="tags">
+              @for (tag of role.tags; track tag) {
+                <span class="tag">{{ tag }}</span>
+              }
+            </div>
+          </article>
+        }
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <header class="section-head">
+        <span class="section-no">02</span>
+        <div>
+          <h2>Technical skills</h2>
+          <p>The toolkit I use to design, build, test, and ship frontend products.</p>
+        </div>
+      </header>
+
+      <div class="skill-grid">
+        @for (group of skillGroups; track group.title) {
+          <article class="skill-card">
+            <h3>{{ group.title }}</h3>
+            <div class="chips">
+              @for (item of group.items; track item) {
+                <span class="chip">{{ item }}</span>
+              }
+            </div>
+          </article>
+        }
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <header class="section-head">
+        <span class="section-no">03</span>
+        <div>
+          <h2>Education</h2>
+          <p>Academic foundation in computer science and engineering.</p>
+        </div>
+      </header>
+
+      <div class="education-grid">
+        @for (item of education; track item.degree) {
+          <article class="edu-card">
+            <span class="edu-year">{{ item.year }}</span>
+            <div>
+              <h3>{{ item.degree }}</h3>
+              <p>{{ item.school }}</p>
+            </div>
+            <span class="edu-score">{{ item.detail }}</span>
+          </article>
+        }
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <header class="section-head">
+        <span class="section-no">04</span>
+        <div>
+          <h2>Certifications</h2>
+          <p>Continuous learning across cloud, full stack, languages, and testing.</p>
+        </div>
+      </header>
+
+      <ul class="cert-list">
+        @for (cert of certifications; track cert) {
+          <li>
+            <span class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg>
+            </span>
+            <span>{{ cert }}</span>
+          </li>
+        }
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <span>Baarath S · UI &amp; Angular Developer</span>
+      <span>Built with Angular 20</span>
+    </footer>
+  </main>
+</div>
