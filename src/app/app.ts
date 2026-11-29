@@ -39,8 +39,8 @@ export class App implements AfterViewInit, OnDestroy {
   ];
 
   readonly email = 'baarath27@gmail.com';
-  readonly phone = '+91 70106 50763';
-  readonly tel = '+917010650763';
+  readonly phone = '+91 7010650763';
+  readonly tel = '+91701065763';
   readonly linkedinUrl = 'https://www.linkedin.com/in/baarath/';
   readonly githubUrl = 'https://github.com/baarath27';
   readonly resumeUrl = 'Angular_Developer_6Years_Baarath_resume.pdf';
@@ -68,10 +68,11 @@ export class App implements AfterViewInit, OnDestroy {
       tagline: 'Design systems, agentic AI experiences, and frontend architecture for enterprise applications.',
       current: true,
       highlights: [
-        'Built the Adapt UI framework that standardized components and accelerated delivery across enterprise teams.',
-        'Delivered an agentic AI conversational application in Angular with message rendering, conversational state handling, and workflow orchestration.',
+        'Developed an Adapt UI framework for internal applications to standardize UI patterns and accelerate feature development.',
+        'Built an end-to-end Agentic AI conversational application in Angular with message rendering, conversational state handling, interactive components, and conversational workflows.',
         'Created reusable, WCAG-aligned components with keyboard navigation and screen-reader support.',
-        'Integrated frontend modules with REST APIs and analysed existing codebases to map workflows, dependencies, and coding standards.',
+        'Integrated frontend modules with REST APIs and analysed existing codebases to map workflows, dependencies, integration points, and coding standards.',
+        'Collaborated with development, backend, QA, and business teams to integrate new features into existing applications.',
         'Used Cursor AI and GitHub Copilot for development, refactoring, debugging, code analysis, and unit tests.',
         'Maintained unit tests with Jest and Jasmine to protect code quality and regression safety.',
       ],
@@ -86,6 +87,7 @@ export class App implements AfterViewInit, OnDestroy {
         'Developed and enhanced a banking bot application using JavaScript and Angular for conversational user flows.',
         'Integrated REST APIs and WebSocket communication to support real-time data handling.',
         'Built responsive, reusable UI components aligned with enterprise design standards.',
+        'Analysed existing application modules and delivered enhancements while preserving functionality and coding standards.',
         'Partnered with backend and business teams to translate requirements into functional UI features.',
       ],
       tags: ['JavaScript', 'Angular', 'WebSocket', 'REST APIs', 'Responsive UI'],
@@ -145,15 +147,15 @@ export class App implements AfterViewInit, OnDestroy {
   readonly skillGroups: SkillGroup[] = [
     {
       title: 'Frontend',
-      items: ['Angular 8–20', 'Angular 20', 'TypeScript', 'JavaScript ES6+', 'RxJS', 'NgRx', 'HTML5', 'CSS3', 'SCSS', 'Bootstrap'],
+      items: ['Angular 8–20', 'Angular 20', 'TypeScript', 'JavaScript ES6+', 'RxJS', 'NgRx', 'HTML5', 'CSS3', 'SCSS', 'Bootstrap 5'],
     },
     {
       title: 'Architecture & Performance',
-      items: ['Modular Architecture', 'Lazy Loading', 'Change Detection', 'Performance Optimization'],
+      items: ['Modular Architecture', 'Lazy Loading', 'Change Detection', 'Performance Optimization', 'Responsive Design'],
     },
     {
-      title: 'Accessibility',
-      items: ['WCAG', 'ARIA', 'Keyboard Navigation', 'Screen Reader Support'],
+      title: 'Accessibility & UI Standards',
+      items: ['WCAG', 'ARIA', 'Keyboard Navigation', 'Screen Reader Support', 'Figma'],
     },
     {
       title: 'Testing',
