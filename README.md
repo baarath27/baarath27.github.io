@@ -1,8 +1,8 @@
 # Baarath S — Résumé Website
 
-A responsive, single-page résumé site built with Angular 20. Content lives in `src/app/app.ts`, so the profile, roles, skills, education, and certifications can be edited without touching the template.
+A responsive, single-page developer portfolio built with Angular 20. Content lives in `src/app/app.ts`, so the profile, roles, projects, skills, AI-assisted engineering section, education, and certifications can be edited without touching the template.
 
-Features: light/dark theme, sticky section navigation with scroll spy, copy-email button, print / save-as-PDF stylesheet, responsive layouts, and accessibility basics (skip link, focus states, reduced-motion support).
+Features: light/dark theme, sticky navigation with scroll spy and mobile menu, resume PDF download, copy-email button, section reveal animations, print / save-as-PDF stylesheet, responsive layouts, SEO/Open Graph metadata, and accessibility basics (skip link, focus states, reduced-motion support).
 
 ## Local development
 
